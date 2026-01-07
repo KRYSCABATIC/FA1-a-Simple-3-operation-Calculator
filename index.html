@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Welcome to my simple calculator page!</h2>
+<p id="numbers"></p>
+<p id="result"></p>
+<p id="result2"></p>
+<p id="result3"></p>
+
+<p id="add"></p>
+<p id="subtract"></p>
+<p id="multiply"></p>
+<p id="num1"></p>
+<p id="num2"></p>
+
+
+
+<script>
+// Step 1: Get two numbers using prompt
+let num1 = Number(prompt("Enter the first number:"));
+
+let num2 = Number(prompt("Enter the second number:"));
+
+// Step 2: Perform operations
+let sum = num1 + num2;
+let difference = num1 - num2;
+let product = num1 * num2;
+
+// Step 3: Display numbers and results using document.write()
+
+// Display the numbers
+document.write("Numbers: " + num1 + " , " +num2);
+document.write("<br>");
+
+// Display the sum
+document.write("Sum: " + sum);
+document.write("<br>");
+
+//Display difference
+document.write("Difference: " + difference);
+document.write("<br>");
+
+// Display multiply
+document.write("Product: " + product);
+document.write("<br>");
+
+// Step 4: Display results using innerHTML
+
+// Display the numbers
+document.getElementById("numbers").innerHTML = "Numbers: " + num1 + ", " + num2 + "<br>";
+
+// Display the sum (addition)
+document.getElementById("result").innerHTML =
+ "Sum: " + sum + "<br>";
+ // Display the difference (subtraction)
+document.getElementById("result2").innerHTML =
+ "Difference: " + difference + "<br>";
+ // Display the product (multiplicationn)
+document.getElementById("result3").innerHTML =
+ "Product: " + product + "<br>";
+</script>
+</body>
+</html>
